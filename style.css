@@ -1,0 +1,135 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:600px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#333;
+}
+
+.input-section{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+#taskInput{
+    flex:1;
+    padding:12px;
+    border:2px solid #ddd;
+    border-radius:8px;
+    outline:none;
+}
+
+#taskInput:focus{
+    border-color:#4facfe;
+}
+
+#addBtn{
+    padding:12px 20px;
+    border:none;
+    background:#4facfe;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+#addBtn:hover{
+    background:#2f8fff;
+}
+
+.filters{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.filter-btn{
+    padding:8px 15px;
+    border:none;
+    background:#eaeaea;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.filter-btn.active{
+    background:#4facfe;
+    color:white;
+}
+
+#taskList{
+    list-style:none;
+}
+
+.task{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    margin-bottom:10px;
+    transition:0.3s;
+}
+
+.task.completed .task-text{
+    text-decoration:line-through;
+    color:#888;
+}
+
+.task-left{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.actions{
+    display:flex;
+    gap:5px;
+}
+
+.edit-btn,
+.delete-btn{
+    border:none;
+    padding:6px 10px;
+    cursor:pointer;
+    border-radius:5px;
+    color:white;
+}
+
+.edit-btn{
+    background:#ffc107;
+}
+
+.delete-btn{
+    background:#dc3545;
+}
+
+.stats{
+    text-align:center;
+    margin-top:20px;
+    color:#555;
+}
